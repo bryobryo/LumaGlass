@@ -1,0 +1,13 @@
+.dart_tool/
+.packages
+.pub/
+build/
+example/.dart_tool/
+example/build/
+example/android/.gradle/
+example/android/local.properties
+example/ios/Flutter/ephemeral/
+.idea/
+.vscode/
+*.iml
+.DS_Store

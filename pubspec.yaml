@@ -1,0 +1,21 @@
+name: luma_glass
+description: Liquid-glass-inspired Flutter rendering toolkit tuned for Android, with an optional native Canvas reference renderer.
+version: 0.1.0
+repository: https://github.com/rekjorekjo/LumaGlass
+issue_tracker: https://github.com/rekjorekjo/LumaGlass/issues
+license: Apache-2.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

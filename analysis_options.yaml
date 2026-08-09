@@ -1,0 +1,13 @@
+analyzer:
+  exclude:
+    - example/build/**
+    - build/**
+  errors:
+    unused_import: warning
+    dead_code: warning
+linter:
+  rules:
+    avoid_print: true
+    prefer_const_constructors: true
+    prefer_final_locals: true
+    use_super_parameters: true
